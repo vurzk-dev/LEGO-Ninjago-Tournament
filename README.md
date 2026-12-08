@@ -6,7 +6,7 @@
 
 # LEGO Ninjago Tournament Remake
 [![Descargas](https://img.shields.io/github/downloads/vurzk-dev/LEGO-Ninjago-Tournament/total?label=downloads%40all)](../../releases/latest)
-[![Discord](https://img.shields.io/discord/1544079267388723200?logo=discord&label=Discord&color=blue)](https://discord.gg/mNpNgD9ebv)
+[![Discord](https://img.shields.io/discord/1544079267388723200?logo=discord&label=Discord&color=blue)](https://discord.gg/wKN6HyAnAb)
 
 # Nuestra Misión 🎯:
 
